@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D'Lake – ресторант на пистата в Пампорово | Хижата</title>
+<meta name="description" content="Дървената хижа D'Lake на пистата в Пампорово: печка на дърва, кът с дивани, тераса на снега с гледка към пистата.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://dlake.example/hizhata.html">
+<link rel="alternate" hreflang="bg" href="https://dlake.example/hizhata.html">
+<link rel="alternate" hreflang="en" href="https://dlake.example/hizhata.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://dlake.example/hizhata.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="D'Lake">
+<meta property="og:title" content="D'Lake – ресторант на пистата в Пампорово | Хижата">
+<meta property="og:description" content="Дървената хижа D'Lake на пистата в Пампорово: печка на дърва, кът с дивани, тераса на снега с гледка към пистата.">
+<meta property="og:url" content="https://dlake.example/hizhata.html">
+<meta property="og:image" content="https://dlake.example/uploads/gm_48.jpg">
+<meta property="og:locale" content="bg_BG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F3A2E">
+<script type="application/ld+json" id="ld-restaurant">{"@context":"https://schema.org","@type":"Restaurant","name":"D'Lake","servesCuisine":"Bulgarian","telephone":"+359878693590","address":{"@type":"PostalAddress","addressLocality":"Пампорово","postalCode":"4703","addressRegion":"Смолян","addressCountry":"BG"},"geo":{"@type":"GeoCoordinates","latitude":41.6363654,"longitude":24.6903368},"openingHours":["Mo-Su 09:00-17:00"],"hasMenu":"https://dlake.example/menu.html","acceptsReservations":true,"image":"https://dlake.example/uploads/gm_48.jpg","url":"https://dlake.example/"}</script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;700;800&family=Fira+Sans:wght@400;500;600&family=Fira+Sans+Condensed:wght@500;600&display=swap&subset=cyrillic,latin-ext">
+<style>html,body{margin:0;background:#F6F4EF;color:#1E1B18;font-family:'Fira Sans',sans-serif;-webkit-text-size-adjust:100%}*{box-sizing:border-box}a{color:#A8432F}a:hover{color:#7E2F20}:focus-visible{outline:3px solid #2A6FB5;outline-offset:2px}@media (prefers-reduced-motion: reduce){*{transition:none!important}}</style>
+<script src="main.js"></script>
+</helmet>
+<dc-import name="Header" page="hut" hint-size="100%,72px"></dc-import>
+<sc-if value="{{ ready }}" hint-placeholder-val="{{ true }}">
+<main style="max-width:1240px;margin:0 auto;padding:40px 24px 72px">
+  <div style="display:flex;flex-wrap:wrap;gap:16px 40px;align-items:flex-end;margin-bottom:40px">
+    <h1 style="flex:1 1 300px;font-family:Bitter,serif;font-weight:800;font-size:clamp(40px,5vw,64px);line-height:1.05;margin:0">{{ t.h1 }}</h1>
+    <p style="flex:2 1 420px;margin:0;font-size:19px;line-height:1.55;max-width:62ch;text-wrap:pretty">{{ t.intro }}</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px">
+    <sc-for list="{{ photos }}" as="ph" hint-placeholder-count="6">
+      <button type="button" data-reveal onClick="{{ ph.open }}" aria-label="{{ ph.alt }}" style="display:block;width:100%;padding:0;border:8px solid #8A5A35;background:#8A5A35;border-radius:2px;cursor:zoom-in">
+        <img src="{{ ph.src }}" alt="{{ ph.alt }}" loading="lazy" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid #F6F4EF">
+      </button>
+    </sc-for>
+  </div>
+  <sc-if value="{{ season }}" hint-placeholder-val="{{ false }}">
+    <section aria-labelledby="summer" style="margin-top:72px;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+      <div data-reveal style="flex:1 1 280px;max-width:420px;border:8px solid #8A5A35;background:#8A5A35;border-radius:2px">
+        <img src="uploads/gm_29.jpg" alt="{{ t.lakeAlt }}" loading="lazy" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border:1px solid #F6F4EF">
+      </div>
+      <div style="flex:1 1 320px;display:flex;flex-direction:column;gap:16px">
+        <h2 id="summer" style="font-family:Bitter,serif;font-weight:800;font-size:clamp(32px,4vw,48px);line-height:1.1;margin:0">{{ t.summer }}</h2>
+        <p style="margin:0;font-size:19px;line-height:1.55">{{ season }}</p>
+      </div>
+    </section>
+  </sc-if>
+</main>
+<sc-if value="{{ lb.open }}" hint-placeholder-val="{{ false }}">
+  <div role="dialog" aria-modal="true" aria-label="{{ lb.alt }}" onClick="{{ lb.backdrop }}" style="position:fixed;inset:0;z-index:70;background:rgba(30,27,24,.95);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:64px 16px 24px">
+    <button type="button" ref="{{ closeRef }}" onClick="{{ lb.close }}" aria-label="{{ t.close }}" style="position:absolute;top:12px;right:12px;width:52px;height:52px;display:flex;align-items:center;justify-content:center;background:#F6F4EF;color:#1E1B18;border:0;border-radius:4px;cursor:pointer">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" style="stroke-width:2;stroke-linecap:round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+    </button>
+    <img src="{{ lb.src }}" alt="{{ lb.alt }}" style="display:block;max-width:min(1200px,100%);max-height:calc(100vh - 200px);object-fit:contain;border:8px solid #8A5A35">
+    <p style="margin:0;color:#F6F4EF;font-size:16px;text-align:center">{{ lb.alt }} · {{ lb.count }}</p>
+    <div style="display:flex;gap:16px">
+      <button type="button" onClick="{{ lb.prev }}" aria-label="{{ t.prev }}" style="min-width:64px;min-height:52px;background:#F6F4EF;color:#1E1B18;border:0;border-radius:4px;font-size:24px;cursor:pointer">←</button>
+      <button type="button" onClick="{{ lb.next }}" aria-label="{{ t.next }}" style="min-width:64px;min-height:52px;background:#F6F4EF;color:#1E1B18;border:0;border-radius:4px;font-size:24px;cursor:pointer">→</button>
+    </div>
+  </div>
+</sc-if>
+</sc-if>
+<dc-import name="Footer" hint-size="100%,420px"></dc-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const T = {
+  bg: {
+    title: "D'Lake – ресторант на пистата в Пампорово | Хижата", desc: "Дървената хижа D'Lake на пистата в Пампорово: печка на дърва, кът с дивани, тераса на снега с гледка към пистата.",
+    h1: "Хижата",
+    intro: "D'Lake е малка дървена хижа точно на пистата в Пампорово. Вътре гори печка на дърва, а до нея са подредени дървата за деня. В дъното има кът с дивани и меки завивки, с прозорци към пистата. Навън е терасата с дървени пейки, където в слънчевите дни се седи направо на снега.",
+    summer: "Лятото", lakeAlt: "Язовирът край Пампорово през лятото, с гора наоколо", close: "Затвори", prev: "Предишна снимка", next: "Следваща снимка"
+  },
+  en: {
+    title: "D'Lake – restaurant on the ski slope in Pamporovo | The hut", desc: "The D'Lake wooden hut on the slope in Pamporovo: wood-burning stove, sofa corner and a terrace on the snow facing the slope.",
+    h1: "The hut",
+    intro: "D'Lake is a small wooden hut right on the ski slope in Pamporovo. Inside, a wood-burning stove is going, with the day's firewood stacked beside it. At the back there is a corner with sofas and soft throws, with windows facing the slope. Outside is the terrace with wooden benches, where on sunny days you sit right on the snow.",
+    summer: "In summer", lakeAlt: "The lake near Pamporovo in summer, surrounded by forest", close: "Close", prev: "Previous photo", next: "Next photo"
+  }
+};
+const PHOTOS = [
+  ['49', 'Червената фасада и терасата с пейки', 'The red facade and the terrace with benches'],
+  ['41', 'Терасата с дървения парапет', 'The terrace with its wooden railing'],
+  ['24', 'Скиори на терасата в слънчев ден', 'Skiers on the terrace on a sunny day'],
+  ['07', 'Хижата и пейките в снега', 'The hut and benches in the snow'],
+  ['01', 'Печката на дърва и подредените дърва', 'The wood-burning stove and stacked firewood'],
+  ['23', 'Печката и маса с червена покривка', 'The stove and a table with a red tablecloth'],
+  ['30', 'Салонът с печката и прозорците към пистата', 'The dining room with the stove and windows facing the slope'],
+  ['05', 'Маси с червени покривки и прозорци към пистата', 'Tables with red tablecloths and windows facing the slope'],
+  ['06', 'Кътът с дивана и меките завивки', 'The sofa corner with soft throws'],
+  ['31', 'Кътът с дивана и прозорец към снега', 'The sofa corner with a window onto the snow'],
+  ['38', 'Чай с мед и лимон на терасата', 'Tea with honey and lemon on the terrace'],
+  ['28', 'Бира на масата', 'A beer on the table'],
+  ['43', 'Тъмна бира на терасата с гледка към пистата', 'A dark beer on the terrace with a view of the slope'],
+  ['10', 'Домашен суджук пред хижата', 'Homemade sudzhuk in front of the hut'],
+  ['26', 'Суджук на стойка под снега', 'Sudzhuk on a rack in the falling snow']
+];
+
+class Component extends DCLogic {
+  state = { ready: false, idx: -1 };
+  closeRef = React.createRef();
+  componentDidMount() {
+    this.onKey = e => {
+      if (this.state.idx < 0) return;
+      if (e.key === 'Escape') this.close();
+      else if (e.key === 'ArrowRight') this.step(1);
+      else if (e.key === 'ArrowLeft') this.step(-1);
+    };
+    window.addEventListener('keydown', this.onKey);
+    const go = () => window.DLAKE ? this.boot() : setTimeout(go, 30);
+    go();
+  }
+  boot() {
+    this.h = () => { this.seo(); this.forceUpdate(); };
+    window.addEventListener('dlake', this.h);
+    this.seo();
+    this.setState({ ready: true });
+  }
+  componentWillUnmount() { window.removeEventListener('keydown', this.onKey); window.removeEventListener('dlake', this.h); }
+  componentDidUpdate(_, prev) {
+    if (prev.idx < 0 && this.state.idx >= 0 && this.closeRef.current) this.closeRef.current.focus();
+  }
+  seo() { const t = T[window.DLAKE.lang()]; window.DLAKE.seo('hut', t.title, t.desc); }
+  open(i) { this.opener = document.activeElement; this.setState({ idx: i }); }
+  close() { this.setState({ idx: -1 }); if (this.opener && this.opener.focus) this.opener.focus(); }
+  step(d) { this.setState(s => ({ idx: (s.idx + d + PHOTOS.length) % PHOTOS.length })); }
+  renderVals() {
+    const D = window.DLAKE;
+    if (!this.state.ready || !D) return { ready: false, t: T.bg, lb: { open: false } };
+    const L = D.lang(), t = T[L], li = L === 'bg' ? 1 : 2, i = this.state.idx;
+    const photos = PHOTOS.map((p, k) => ({ src: `uploads/gm_${p[0]}.jpg`, alt: p[li], open: () => this.open(k) }));
+    const cur = photos[i];
+    return {
+      ready: true, t, photos, season: D.SEASON_NOTE[L] || '', closeRef: this.closeRef,
+      lb: {
+        open: i >= 0, src: cur ? cur.src : '', alt: cur ? cur.alt : '', count: `${i + 1} / ${photos.length}`,
+        close: e => { e.stopPropagation(); this.close(); },
+        prev: e => { e.stopPropagation(); this.step(-1); },
+        next: e => { e.stopPropagation(); this.step(1); },
+        backdrop: e => { if (e.target === e.currentTarget) this.close(); }
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>

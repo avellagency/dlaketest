@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D'Lake – ресторант на пистата в Пампорово | Контакт и резервация</title>
+<meta name="description" content="Обадете се на D'Lake на +359 87 869 3590 или изпратете заявка за резервация за група. Viber и WhatsApp.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://dlake.example/kontakt.html">
+<link rel="alternate" hreflang="bg" href="https://dlake.example/kontakt.html">
+<link rel="alternate" hreflang="en" href="https://dlake.example/kontakt.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://dlake.example/kontakt.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="D'Lake">
+<meta property="og:title" content="D'Lake – ресторант на пистата в Пампорово | Контакт и резервация">
+<meta property="og:description" content="Обадете се на D'Lake на +359 87 869 3590 или изпратете заявка за резервация за група. Viber и WhatsApp.">
+<meta property="og:url" content="https://dlake.example/kontakt.html">
+<meta property="og:image" content="https://dlake.example/uploads/gm_48.jpg">
+<meta property="og:locale" content="bg_BG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F3A2E">
+<script type="application/ld+json" id="ld-restaurant">{"@context":"https://schema.org","@type":"Restaurant","name":"D'Lake","servesCuisine":"Bulgarian","telephone":"+359878693590","address":{"@type":"PostalAddress","addressLocality":"Пампорово","postalCode":"4703","addressRegion":"Смолян","addressCountry":"BG"},"geo":{"@type":"GeoCoordinates","latitude":41.6363654,"longitude":24.6903368},"openingHours":["Mo-Su 09:00-17:00"],"hasMenu":"https://dlake.example/menu.html","acceptsReservations":true,"image":"https://dlake.example/uploads/gm_48.jpg","url":"https://dlake.example/"}</script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;700;800&family=Fira+Sans:wght@400;500;600&family=Fira+Sans+Condensed:wght@500;600&display=swap&subset=cyrillic,latin-ext">
+<style>html,body{margin:0;background:#F6F4EF;color:#1E1B18;font-family:'Fira Sans',sans-serif;-webkit-text-size-adjust:100%}*{box-sizing:border-box}a{color:#A8432F}a:hover{color:#7E2F20}:focus-visible{outline:3px solid #2A6FB5;outline-offset:2px}@media (prefers-reduced-motion: reduce){*{transition:none!important}}</style>
+<script src="main.js"></script>
+</helmet>
+<dc-import name="Header" page="contact" hint-size="100%,72px"></dc-import>
+<sc-if value="{{ ready }}" hint-placeholder-val="{{ true }}">
+<main style="max-width:1240px;margin:0 auto;padding:40px 24px 72px">
+  <h1 style="font-family:Bitter,serif;font-weight:800;font-size:clamp(40px,5vw,64px);line-height:1.05;margin:0 0 24px">{{ t.h1 }}</h1>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-bottom:72px">
+    <a href="tel:{{ phone }}" style="min-height:72px;display:flex;align-items:center;justify-content:center;gap:12px;background:#A8432F;color:#FFFFFF;font-weight:600;font-size:20px;text-decoration:none;border-radius:4px" style-hover="background:#8C3624;color:#FFFFFF">{{ g.call }} · {{ phoneLabel }}</a>
+    <a href="viber://chat?number=%2B359878693590" style="min-height:72px;display:flex;align-items:center;justify-content:center;border:2px solid #1E1B18;color:#1E1B18;font-weight:600;font-size:20px;text-decoration:none;border-radius:4px" style-hover="background:#E9E4DA;color:#1E1B18">Viber</a>
+    <a href="https://wa.me/359878693590" target="_blank" rel="noopener" style="min-height:72px;display:flex;align-items:center;justify-content:center;border:2px solid #1E1B18;color:#1E1B18;font-weight:600;font-size:20px;text-decoration:none;border-radius:4px" style-hover="background:#E9E4DA;color:#1E1B18">WhatsApp</a>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start">
+    <form onSubmit="{{ submit }}" style="flex:3 1 420px;min-width:0;display:flex;flex-direction:column;gap:20px">
+      <h2 style="font-family:Bitter,serif;font-weight:800;font-size:clamp(28px,3vw,40px);margin:0">{{ t.formTitle }}</h2>
+      <label style="display:flex;flex-direction:column;gap:6px;font-weight:500">{{ t.name }}
+        <input type="text" name="name" value="{{ f.name }}" onChange="{{ on.name }}" style="min-height:48px;padding:0 14px;border:2px solid #1E1B18;border-radius:4px;background:#FFFFFF;font-family:'Fira Sans',sans-serif;font-size:17px">
+      </label>
+      <label style="display:flex;flex-direction:column;gap:6px;font-weight:500">{{ t.phone }}
+        <input type="tel" name="phone" value="{{ f.phone }}" onChange="{{ on.phone }}" style="min-height:48px;padding:0 14px;border:2px solid #1E1B18;border-radius:4px;background:#FFFFFF;font-family:'Fira Sans',sans-serif;font-size:17px">
+      </label>
+      <div style="display:flex;flex-wrap:wrap;gap:20px">
+        <label style="flex:1 1 180px;display:flex;flex-direction:column;gap:6px;font-weight:500">{{ t.date }}
+          <input type="date" name="date" min="{{ today }}" value="{{ f.date }}" onChange="{{ on.date }}" style="min-height:48px;padding:0 14px;border:2px solid #1E1B18;border-radius:4px;background:#FFFFFF;font-family:'Fira Sans',sans-serif;font-size:17px">
+        </label>
+        <label style="flex:1 1 140px;display:flex;flex-direction:column;gap:6px;font-weight:500">{{ t.people }}
+          <select name="people" value="{{ f.people }}" onChange="{{ on.people }}" style="min-height:48px;padding:0 14px;border:2px solid #1E1B18;border-radius:4px;background:#FFFFFF;font-family:'Fira Sans',sans-serif;font-size:17px">
+            <sc-for list="{{ peopleOpts }}" as="o" hint-placeholder-count="5"><option value="{{ o }}">{{ o }}</option></sc-for>
+          </select>
+        </label>
+      </div>
+      <fieldset style="border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px">
+        <legend style="font-weight:500;padding:0;margin-bottom:8px">{{ t.time }}</legend>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <sc-for list="{{ times }}" as="c" hint-placeholder-count="16">
+            <button type="button" onClick="{{ c.onClick }}" aria-pressed="{{ c.pressed }}" style="min-width:72px;min-height:48px;border:2px solid #1E1B18;border-radius:4px;background:{{ c.bg }};color:{{ c.fg }};font-family:'Fira Sans Condensed',sans-serif;font-weight:600;font-size:16px;cursor:pointer">{{ c.v }}</button>
+          </sc-for>
+        </div>
+      </fieldset>
+      <label style="display:flex;flex-direction:column;gap:6px;font-weight:500">{{ t.note }}
+        <textarea name="note" rows="3" value="{{ f.note }}" onChange="{{ on.note }}" placeholder="{{ t.notePh }}" style="padding:12px 14px;border:2px solid #1E1B18;border-radius:4px;background:#FFFFFF;font-family:'Fira Sans',sans-serif;font-size:17px;resize:vertical"></textarea>
+      </label>
+      <button type="submit" style="align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;background:#A8432F;color:#FFFFFF;border:0;font-family:'Fira Sans',sans-serif;font-weight:600;font-size:18px;border-radius:4px;cursor:pointer;transition:gap .18s ease-out, background .18s" style-hover="background:#8C3624;gap:14px">{{ sendLabel }}<span aria-hidden="true">→</span></button>
+      <p role="status" aria-live="polite" style="margin:0;font-size:17px;line-height:1.5;font-weight:500;color:{{ msgColor }}">{{ msg }}</p>
+    </form>
+    <aside style="flex:2 1 300px;min-width:0;display:flex;flex-direction:column;gap:16px">
+      <h2 style="font-family:Bitter,serif;font-weight:700;font-size:24px;margin:0">{{ g.hoursTitle }}</h2>
+      <sc-for list="{{ hours }}" as="h" hint-placeholder-count="1">
+        <p style="margin:0;display:flex;gap:12px;font-size:17px"><span>{{ h.d }}</span><span style="font-family:'Fira Sans Condensed',sans-serif;font-weight:600">{{ h.h }}</span></p>
+      </sc-for>
+      <p style="margin:0;font-size:17px">{{ g.breakfast }}</p>
+      <h2 style="font-family:Bitter,serif;font-weight:700;font-size:24px;margin:16px 0 0">{{ t.addr }}</h2>
+      <p style="margin:0;font-size:17px">{{ g.address }}</p>
+      <div style="border:8px solid #8A5A35;background:#8A5A35;border-radius:2px">
+        <iframe title="{{ t.mapTitle }}" src="https://www.google.com/maps?q=41.6363654,24.6903368&amp;z=15&amp;output=embed" loading="lazy" style="display:block;width:100%;height:260px;border:1px solid #F6F4EF"></iframe>
+      </div>
+    </aside>
+  </div>
+</main>
+</sc-if>
+<dc-import name="Footer" hint-size="100%,420px"></dc-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const T = {
+  bg: {
+    title: "D'Lake – ресторант на пистата в Пампорово | Контакт и резервация", desc: "Обадете се на D'Lake на +359 87 869 3590 или изпратете заявка за резервация за група. Viber и WhatsApp.",
+    h1: "Контакт и резервация", formTitle: "Резервация за група", name: "Име", phone: "Телефон", date: "Дата", time: "Час",
+    people: "Брой хора", note: "Бележка", notePh: "напр. деца, високо столче", send: "Изпрати", sending: "Изпращане…",
+    addr: "Адрес", mapTitle: "Карта: D'Lake в Пампорово",
+    invalid: "Попълнете име, телефон, дата и час.",
+    ok: "Благодарим! Получихме заявката ви и ще се свържем с вас.",
+    err: "Не успяхме да изпратим. Обадете се на +359 87 869 3590.",
+    demo: "Формата е в демо режим и заявката не е изпратена. За резервация се обадете на +359 87 869 3590."
+  },
+  en: {
+    title: "D'Lake – restaurant on the ski slope in Pamporovo | Contact and booking", desc: "Call D'Lake on +359 87 869 3590 or send a group booking request. Viber and WhatsApp.",
+    h1: "Contact and booking", formTitle: "Group booking", name: "Name", phone: "Phone", date: "Date", time: "Time",
+    people: "Number of people", note: "Note", notePh: "e.g. children, a high chair", send: "Send", sending: "Sending…",
+    addr: "Address", mapTitle: "Map: D'Lake in Pamporovo",
+    invalid: "Please fill in name, phone, date and time.",
+    ok: "Thank you! We received your request and will contact you.",
+    err: "We couldn't send it. Please call +359 87 869 3590.",
+    demo: "The form is in demo mode and the request was not sent. To book, please call +359 87 869 3590."
+  }
+};
+const TIMES = [];
+for (let m = 9 * 60; m <= 16 * 60 + 30; m += 30) TIMES.push(`${String(m / 60 | 0).padStart(2, '0')}:${m % 60 ? '30' : '00'}`);
+console.assert(TIMES.length === 16 && TIMES[15] === '16:30', 'times');
+
+class Component extends DCLogic {
+  state = { ready: false, f: { name: '', phone: '', date: '', time: '', people: '2', note: '' }, st: 'idle' };
+  componentDidMount() { const go = () => window.DLAKE ? this.boot() : setTimeout(go, 30); go(); }
+  boot() {
+    this.h = () => { this.seo(); this.forceUpdate(); };
+    window.addEventListener('dlake', this.h);
+    this.seo();
+    this.setState({ ready: true });
+  }
+  componentWillUnmount() { window.removeEventListener('dlake', this.h); }
+  seo() { const t = T[window.DLAKE.lang()]; window.DLAKE.seo('contact', t.title, t.desc); }
+  set(k, v) { this.setState(s => ({ f: { ...s.f, [k]: v }, st: s.st === 'sending' ? s.st : 'idle' })); }
+  async submit(e) {
+    e.preventDefault();
+    const D = window.DLAKE, f = this.state.f;
+    if (this.state.st === 'sending') return;
+    if (!f.name.trim() || !f.phone.trim() || !f.date || !f.time) return this.setState({ st: 'invalid' });
+    if (D.WEB3FORMS_KEY === 'OVDE_KLJUC') return this.setState({ st: 'demo' });
+    this.setState({ st: 'sending' });
+    try {
+      const r = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: D.WEB3FORMS_KEY, subject: `Резервация – D'Lake – ${f.date} – ${f.people}`, from_name: "D'Lake сайт",
+          name: f.name.trim(), phone: f.phone.trim(), date: f.date, time: f.time, people: f.people, note: f.note.trim(), language: D.lang()
+        })
+      });
+      const j = await r.json().catch(() => null);
+      this.setState({ st: j && j.success === true ? 'ok' : 'err' });
+    } catch (err) { this.setState({ st: 'err' }); }
+  }
+  renderVals() {
+    const D = window.DLAKE;
+    if (!this.state.ready || !D) return { ready: false, t: T.bg, g: {}, f: this.state.f, on: {} };
+    const t = T[D.lang()], { f, st } = this.state;
+    const on = {};
+    ['name', 'phone', 'date', 'people', 'note'].forEach(k => { on[k] = e => this.set(k, e.target.value); });
+    const p = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Sofia' }).format(new Date());
+    return {
+      ready: true, t, g: D.t(), f, on, today: p, phone: D.PHONE, phoneLabel: D.PHONE_LABEL, hours: D.hoursLines(),
+      peopleOpts: Array.from({ length: 30 }, (_, i) => String(i + 1)),
+      times: TIMES.map(v => ({ v, pressed: f.time === v ? 'true' : 'false', bg: f.time === v ? '#1E1B18' : '#FFFFFF', fg: f.time === v ? '#F6F4EF' : '#1E1B18', onClick: () => this.set('time', v) })),
+      submit: e => this.submit(e),
+      sendLabel: st === 'sending' ? t.sending : t.send,
+      msg: { invalid: t.invalid, ok: t.ok, err: t.err, demo: t.demo }[st] || '',
+      msgColor: st === 'ok' ? '#1F3A2E' : '#A8432F'
+    };
+  }
+}
+</script>
+</body>
+</html>

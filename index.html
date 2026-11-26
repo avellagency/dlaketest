@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D'Lake – ресторант на пистата в Пампорово</title>
+<meta name="description" content="Малка дървена хижа до пистата в Пампорово: печка на дърва, домашна кухня, крем супа от манатарки, смилянски боб и закуска до 12:00.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://dlake.example/">
+<link rel="alternate" hreflang="bg" href="https://dlake.example/">
+<link rel="alternate" hreflang="en" href="https://dlake.example/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://dlake.example/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="D'Lake">
+<meta property="og:title" content="D'Lake – ресторант на пистата в Пампорово">
+<meta property="og:description" content="Малка дървена хижа до пистата в Пампорово: печка на дърва, домашна кухня, крем супа от манатарки, смилянски боб и закуска до 12:00.">
+<meta property="og:url" content="https://dlake.example/">
+<meta property="og:image" content="https://dlake.example/uploads/gm_48.jpg">
+<meta property="og:locale" content="bg_BG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F3A2E">
+<script type="application/ld+json" id="ld-restaurant">{"@context":"https://schema.org","@type":"Restaurant","name":"D'Lake","servesCuisine":"Bulgarian","telephone":"+359878693590","address":{"@type":"PostalAddress","addressLocality":"Пампорово","postalCode":"4703","addressRegion":"Смолян","addressCountry":"BG"},"geo":{"@type":"GeoCoordinates","latitude":41.6363654,"longitude":24.6903368},"openingHours":["Mo-Su 09:00-17:00"],"hasMenu":"https://dlake.example/menu.html","acceptsReservations":true,"image":"https://dlake.example/uploads/gm_48.jpg","url":"https://dlake.example/"}</script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;700;800&family=Fira+Sans:wght@400;500;600&family=Fira+Sans+Condensed:wght@500;600&display=swap&subset=cyrillic,latin-ext">
+<style>html,body{margin:0;background:#F6F4EF;color:#1E1B18;font-family:'Fira Sans',sans-serif;-webkit-text-size-adjust:100%}*{box-sizing:border-box}a{color:#A8432F}a:hover{color:#7E2F20}:focus-visible{outline:3px solid #2A6FB5;outline-offset:2px}@media (prefers-reduced-motion: reduce){*{transition:none!important}}</style>
+<script src="main.js"></script>
+</helmet>
+<dc-import name="Header" page="home" hint-size="100%,72px"></dc-import>
+<sc-if value="{{ ready }}" hint-placeholder-val="{{ true }}">
+<main>
+  <section style="padding:0 0 72px">
+    <div style="max-width:1240px;margin:0 auto;padding:clamp(32px,6vw,72px) 24px clamp(32px,5vw,56px);display:flex;flex-direction:column;gap:20px">
+      <h1 style="font-family:Bitter,serif;font-weight:800;font-size:clamp(40px,6vw,80px);line-height:1.02;margin:0;letter-spacing:-0.01em;text-wrap:balance;max-width:16ch">{{ t.h1 }}</h1>
+      <p style="font-size:19px;line-height:1.5;margin:0;max-width:44ch;text-wrap:pretty">{{ t.lead }}</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+        <a href="{{ p.menu }}" style="display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;background:#A8432F;color:#FFFFFF;font-weight:500;font-size:17px;text-decoration:none;border-radius:4px;transition:gap .18s ease-out, background .18s" style-hover="background:#8C3624;gap:14px;color:#FFFFFF">{{ t.seeMenu }}<span aria-hidden="true">→</span></a>
+        <a href="tel:{{ phone }}" style="display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border:2px solid #1E1B18;color:#1E1B18;font-weight:500;font-size:17px;text-decoration:none;border-radius:4px;transition:gap .18s ease-out, background .18s" style-hover="background:#E9E4DA;gap:14px;color:#1E1B18">{{ t.call }}<span aria-hidden="true">→</span></a>
+        <a href="{{ maps }}" target="_blank" rel="noopener" style="font-family:'Fira Sans Condensed',sans-serif;font-weight:500;font-size:16px;color:#1E1B18;text-underline-offset:4px;min-height:44px;display:flex;align-items:center;padding:0 8px">{{ t.rating }}</a>
+      </div>
+    </div>
+    <img src="uploads/gm_24.jpg" alt="{{ t.heroAlt }}" style="display:block;width:100%;height:clamp(320px,70vh,780px);object-fit:cover">
+  </section>
+
+  <section aria-labelledby="eat" style="max-width:1240px;margin:0 auto;padding:72px 24px">
+    <h2 id="eat" style="font-family:Bitter,serif;font-weight:800;font-size:clamp(32px,4vw,48px);line-height:1.1;margin:0 0 40px">{{ t.eatTitle }}</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;padding:24px 0;border-top:1px solid #8A5A35">
+      <div data-reveal style="flex:1 1 260px;max-width:400px;border:8px solid #8A5A35;background:#8A5A35;border-radius:2px">
+        <img src="uploads/gm_22.jpg" alt="{{ d1.name }}" loading="lazy" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid #F6F4EF">
+      </div>
+      <div style="flex:2 1 300px;display:flex;flex-direction:column;gap:8px">
+        <h3 style="margin:0;font-family:Bitter,serif;font-weight:700;font-size:28px;line-height:1.15">{{ d1.name }}</h3>
+        <p style="margin:0;font-size:18px;line-height:1.5">{{ d1.text }}</p>
+        <p style="margin:0;font-family:'Fira Sans Condensed',sans-serif;font-weight:600;font-size:18px">{{ d1.qty }}</p>
+      </div>
+      <span style="flex:none;display:inline-flex;align-items:center;gap:8px;font-family:'Fira Sans Condensed',sans-serif;font-weight:600;font-size:17px"><span style="width:12px;height:12px;background:#2A6FB5"></span>{{ pl.blue }}</span>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;flex-direction:row-reverse;gap:24px 40px;align-items:center;padding:24px 0;border-top:1px solid #8A5A35">
+      <div data-reveal style="flex:1 1 260px;max-width:400px;border:8px solid #8A5A35;background:#8A5A35;border-radius:2px">
+        <img src="uploads/gm_14.jpg" alt="{{ d2.name }}" loading="lazy" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid #F6F4EF">
+      </div>
+      <div style="flex:2 1 300px;display:flex;flex-direction:column;gap:8px">
+        <h3 style="margin:0;font-family:Bitter,serif;font-weight:700;font-size:28px;line-height:1.15">{{ d2.name }}</h3>
+        <p style="margin:0;font-size:18px;line-height:1.5">{{ d2.text }}</p>
+        <p style="margin:0;font-family:'Fira Sans Condensed',sans-serif;font-weight:600;font-size:18px">{{ d2.qty }}</p>
+      </div>
+      <span style="flex:none;display:inline-flex;align-items:center;gap:8px;font-family:'Fira Sans Condensed',sans-serif;font-weight:600;font-size:17px"><span style="width:12px;height:12px;background:#2A6FB5"></span>{{ pl.blue }}</span>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;padding:24px 0;border-top:1px solid #8A5A35">
+      <div data-reveal style="flex:1 1 260px;max-width:400px;border:8px solid #8A5A35;background:#8A5A35;border-radius:2px">
+        <img src="uploads/gm_04.jpg" alt="{{ d3.name }}" loading="lazy" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid #F6F4EF">
+      </div>
+      <div style="flex:2 1 300px;display:flex;flex-direction:column;gap:8px">
+        <h3 style="margin:0;font-family:Bitter,serif;font-weight:700;font-size:28px;line-height:1.15">{{ d3.name }}</h3>
+        <p style="margin:0;font-family:'Fira Sans Condensed',sans-serif;font-weight:600;font-size:18px">{{ d3.qty }}</p>
+      </div>
+      <span style="flex:none;display:inline-flex;align-items:center;gap:8px;font-family:'Fira Sans Condensed',sans-serif;font-weight:600;font-size:17px"><span style="width:12px;height:12px;background:#C8362B"></span>{{ pl.red }}</span>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;flex-direction:row-reverse;gap:24px 40px;align-items:center;padding:24px 0;border-top:1px solid #8A5A35;border-bottom:1px solid #8A5A35">
+      <div aria-hidden="true" style="flex:1 1 260px;max-width:400px;border:8px solid #8A5A35;background:#8A5A35;border-radius:2px">
+        <div style="aspect-ratio:4/3;background:#1F3A2E;border:1px solid #F6F4EF;display:flex;align-items:center;justify-content:center;color:#F6F4EF;font-family:'Fira Sans Condensed',sans-serif;font-weight:600;font-size:64px">{{ d4.qty }}</div>
+      </div>
+      <div style="flex:2 1 300px;display:flex;flex-direction:column;gap:8px">
+        <h3 style="margin:0;font-family:Bitter,serif;font-weight:700;font-size:28px;line-height:1.15">{{ d4.name }}</h3>
+        <p style="margin:0;font-size:18px;line-height:1.5">{{ d4.text }}</p>
+        <p style="margin:0;font-family:'Fira Sans Condensed',sans-serif;font-weight:600;font-size:18px">{{ d4.qty }}</p>
+      </div>
+      <span style="flex:none;display:inline-flex;align-items:center;gap:8px;font-family:'Fira Sans Condensed',sans-serif;font-weight:600;font-size:17px"><span style="width:12px;height:12px;background:#1E1B18"></span>{{ pl.black }}</span>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-top:16px">
+      <p style="margin:0;font-size:15px;color:#4A443E">{{ t.pistaNote }}</p>
+      <a href="{{ p.menu }}" style="font-weight:600;font-size:18px;min-height:48px;display:flex;align-items:center;text-underline-offset:4px">{{ t.fullMenu }}</a>
+    </div>
+  </section>
+
+  <section aria-labelledby="hut" style="max-width:1240px;margin:0 auto;padding:72px 24px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start">
+    <div data-reveal style="flex:3 1 480px;min-width:0;border:8px solid #8A5A35;background:#8A5A35;border-radius:2px">
+      <img src="uploads/gm_01.jpg" alt="{{ t.hutAlt1 }}" loading="lazy" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid #F6F4EF">
+    </div>
+    <div style="flex:2 1 320px;min-width:0;display:flex;flex-direction:column;gap:20px">
+      <h2 id="hut" style="font-family:Bitter,serif;font-weight:800;font-size:clamp(32px,4vw,48px);line-height:1.1;margin:0">{{ t.hutTitle }}</h2>
+      <p style="margin:0;font-size:19px;line-height:1.55;text-wrap:pretty">{{ t.hutText }}</p>
+      <a href="{{ p.hut }}" style="font-weight:600;font-size:18px;min-height:48px;display:flex;align-items:center;text-underline-offset:4px">{{ t.hutLink }}</a>
+      <div data-reveal style="max-width:360px;border:8px solid #8A5A35;background:#8A5A35;border-radius:2px">
+        <img src="uploads/gm_06.jpg" alt="{{ t.hutAlt2 }}" loading="lazy" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid #F6F4EF">
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="sud" style="position:relative;margin:72px 0;border-top:8px solid #8A5A35;border-bottom:8px solid #8A5A35">
+    <img src="uploads/gm_10.jpg" alt="{{ t.sudAlt }}" loading="lazy" style="display:block;width:100%;height:clamp(380px,70vh,720px);object-fit:cover">
+    <div style="position:absolute;left:24px;bottom:24px;max-width:min(440px,calc(100% - 48px));background:#1F3A2E;color:#F6F4EF;padding:24px;display:flex;flex-direction:column;gap:12px;border-radius:2px">
+      <h2 id="sud" style="font-family:Bitter,serif;font-weight:800;font-size:clamp(28px,3vw,40px);line-height:1.1;margin:0">{{ t.sudTitle }}</h2>
+      <p style="margin:0;font-size:18px;line-height:1.5">{{ t.sudText }}</p>
+      <a href="{{ sudHref }}" style="color:#F6F4EF;font-weight:600;font-size:18px;min-height:44px;display:flex;align-items:center;text-underline-offset:4px" style-hover="color:#FFFFFF">{{ t.seeInMenu }}</a>
+    </div>
+  </section>
+
+  <section aria-labelledby="rev" style="max-width:1240px;margin:0 auto;padding:72px 24px">
+    <h2 id="rev" style="font-family:Bitter,serif;font-weight:800;font-size:clamp(32px,4vw,48px);line-height:1.1;margin:0 0 40px">{{ t.revTitle }}</h2>
+    <div style="display:flex;flex-direction:column;gap:40px;max-width:880px">
+      <sc-for list="{{ reviews }}" as="r" hint-placeholder-count="3">
+        <figure style="margin:0;border-left:4px solid #A8432F;padding-left:24px;display:flex;flex-direction:column;gap:12px">
+          <blockquote lang="en" style="margin:0;font-family:Bitter,serif;font-weight:400;font-size:clamp(22px,2.4vw,28px);line-height:1.4;text-wrap:pretty">“{{ r.q }}”</blockquote>
+          <sc-if value="{{ r.tr }}" hint-placeholder-val="{{ false }}">
+            <p style="margin:0;font-size:16px;line-height:1.5;color:#4A443E">({{ t.tr }}: {{ r.tr }})</p>
+          </sc-if>
+          <figcaption style="font-family:'Fira Sans Condensed',sans-serif;font-weight:500;font-size:15px">{{ r.name }}, Google</figcaption>
+        </figure>
+      </sc-for>
+    </div>
+    <a href="{{ maps }}" target="_blank" rel="noopener" style="margin-top:32px;font-weight:600;font-size:18px;min-height:48px;display:inline-flex;align-items:center;text-underline-offset:4px">{{ t.allRev }}</a>
+  </section>
+
+  <section style="border-top:2px solid #8A5A35">
+    <div style="max-width:1240px;margin:0 auto;padding:40px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px">
+      <p style="margin:0;font-family:Bitter,serif;font-weight:700;font-size:clamp(22px,2.4vw,28px)">{{ t.strip }}</p>
+      <a href="{{ p.how }}" style="display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;background:#A8432F;color:#FFFFFF;font-weight:500;font-size:17px;text-decoration:none;border-radius:4px;transition:gap .18s ease-out, background .18s" style-hover="background:#8C3624;gap:14px;color:#FFFFFF">{{ t.stripBtn }}<span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</main>
+</sc-if>
+<dc-import name="Footer" hint-size="100%,420px"></dc-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const T = {
+  bg: {
+    title: "D'Lake – ресторант на пистата в Пампорово", desc: "Малка дървена хижа до пистата в Пампорово: печка на дърва, домашна кухня, крем супа от манатарки, смилянски боб и закуска до 12:00.",
+    heroAlt: "Терасата на хижата в слънчев ден, пълна със скиори, сред снега и боровете",
+    h1: "Топла супа на пистата.", lead: "Малка дървена хижа точно до пистата в Пампорово. Печка на дърва, домашна кухня и закуска до 12:00.",
+    seeMenu: "Виж менюто", call: "Обади се", now: "Сега в Пампорово:", recTitle: "Препоръка при това време",
+    pick: "Изберете времето навън:", cold: "Студено", cool: "Хладно", sunny: "Слънчево", seeInMenu: "Виж в менюто →",
+    rating: "4,8 в Google · 82 отзива", thermo: "Термометър: в Пампорово сега е",
+    eatTitle: "Какво се яде тук",
+    pistaNote: "Синя писта = лека храна между спусканията. Черна писта = сериозно ядене.", fullMenu: "Цялото меню →",
+    hutTitle: "Хижата", hutText: "Вътре гори печка, навън е терасата. Когато е слънчево, можете да седнете направо на снега с гледка към пистата.",
+    hutLink: "Разгледайте хижата →", hutAlt1: "Печката на дърва и подредените дърва в хижата", hutAlt2: "Кътът с дивана и меките завивки",
+    sudTitle: "Домашен суджук", sudText: "Домашен суджук, на скара или с яйца сутрин.", sudAlt: "Домашен суджук, окачен на стойка пред хижата в снега",
+    revTitle: "Отзиви", tr: "превод", allRev: "Всички отзиви в Google →",
+    strip: "Пампорово · на пистата · безплатен паркинг", stripBtn: "Как да стигнете",
+    d1: { name: "Крем супа от манатарки", text: "Кремообразна, с истински манатарки отгоре." },
+    d2: { name: "Смилянски боб", text: "Смилянският боб е от Родопите. Опитайте го с еспресо." },
+    d3: { name: "Качамак с дърпано телешко", text: "" },
+    d4: { name: "Свински джолан, печен на бавен огън, с кисело зеле", text: "За тези, които приключват за деня." },
+    rec: {
+      breakfast: { title: "Домашни мекички с пудра захар и сирене + чай с мед", text: "Закуската е до 12:00." },
+      bob: { title: "Смилянски боб + еспресо", text: "Звучи странно, но нашите гости се кълнат в тази комбинация." },
+      soup: { title: "Крем супа от манатарки", text: "Най-поръчваната ни супа." },
+      kachamak: { title: "Качамак с дърпано телешко", text: "" },
+      pizza: { title: "Пица D'Lake и място на терасата", text: "" }
+    },
+    tr1: "Най-доброто място за хапване по пистите на Пампорово. Приветлив, усмихнат персонал, бързо обслужване, а всяко ястие е домашно и вкусно.",
+    tr2: "Най-хубавите супи, които съм опитвал! Супата от гъби е божествена.",
+    tr3: "Много добро местоположение до ски пистите. Хубава гледка. Топло и уютно място."
+  },
+  en: {
+    title: "D'Lake – restaurant on the ski slope in Pamporovo", desc: "A small wooden hut by the slope in Pamporovo: wood-burning stove, home cooking, cream of porcini soup, Smilyan beans and breakfast until 12:00.",
+    heroAlt: "The hut's sunny terrace full of skiers, among snow and pine trees",
+    h1: "Warm soup on the slope.", lead: "A small wooden hut right by the ski slope in Pamporovo. Wood-burning stove, home cooking and breakfast until 12:00.",
+    seeMenu: "See the menu", call: "Call us", now: "Now in Pamporovo:", recTitle: "Our pick for this weather",
+    pick: "Choose the weather outside:", cold: "Cold", cool: "Chilly", sunny: "Sunny", seeInMenu: "See in the menu →",
+    rating: "4.8 on Google · 82 reviews", thermo: "Thermometer: right now in Pamporovo it is",
+    eatTitle: "What people eat here",
+    pistaNote: "Blue slope = light food between runs. Black slope = a serious meal.", fullMenu: "Full menu →",
+    hutTitle: "The hut", hutText: "Inside, the stove is burning; outside is the terrace. When it's sunny, you can sit right on the snow with a view of the slope.",
+    hutLink: "Look around the hut →", hutAlt1: "The wood-burning stove and stacked firewood inside the hut", hutAlt2: "The sofa corner with soft throws",
+    sudTitle: "Homemade sudzhuk", sudText: "Homemade sudzhuk, grilled or with eggs in the morning.", sudAlt: "Homemade sudzhuk hanging on a rack in the snow in front of the hut",
+    revTitle: "Reviews", tr: "", allRev: "All reviews on Google →",
+    strip: "Pamporovo · on the slope · free parking", stripBtn: "How to get here",
+    d1: { name: "Cream of porcini soup", text: "Creamy, with real porcini mushrooms on top." },
+    d2: { name: "Smilyan beans", text: "Smilyan beans come from the Rhodopes. Try them with an espresso." },
+    d3: { name: "Kachamak with pulled beef", text: "" },
+    d4: { name: "Slow-roasted pork knuckle with sauerkraut", text: "For those who are done for the day." },
+    rec: {
+      breakfast: { title: "Homemade mekitsi with powdered sugar and white cheese + tea with honey", text: "Breakfast is served until 12:00." },
+      bob: { title: "Smilyan beans + espresso", text: "Sounds odd, but our guests swear by this combination." },
+      soup: { title: "Cream of porcini soup", text: "Our most ordered soup." },
+      kachamak: { title: "Kachamak with pulled beef", text: "" },
+      pizza: { title: "D'Lake pizza and a seat on the terrace", text: "" }
+    }
+  }
+};
+const REC = {
+  breakfast: { id: 'mekichki', img: '' }, bob: { id: 'smilyanski-bob', img: 'uploads/gm_14.jpg' },
+  soup: { id: 'manatarki', img: 'uploads/gm_22.jpg' }, kachamak: { id: 'kachamak-teleshko', img: 'uploads/gm_04.jpg' },
+  pizza: { id: 'pitsa-dlake', img: 'uploads/gm_49.jpg' }
+};
+const MANUAL = { cold: -8, cool: 3, sunny: 12 };
+const API = 'https://api.open-meteo.com/v1/forecast?latitude=41.6364&longitude=24.6903&current=temperature_2m,weather_code&timezone=Europe%2FSofia';
+
+class Component extends DCLogic {
+  state = { ready: false, temp: undefined, level: -20, manual: null };
+  componentDidMount() { const go = () => window.DLAKE ? this.boot() : setTimeout(go, 30); go(); }
+  boot() {
+    const D = window.DLAKE;
+    this.h = () => { this.seo(); this.forceUpdate(); };
+    window.addEventListener('dlake', this.h);
+    this.seo();
+    D.restaurantLD();
+    this.setState({ ready: true });
+  }
+  componentWillUnmount() { window.removeEventListener('dlake', this.h); cancelAnimationFrame(this.raf); }
+  seo() { const t = T[window.DLAKE.lang()]; window.DLAKE.seo('home', t.title, t.desc); }
+  async fetchTemp() {
+    const ctrl = new AbortController(), to = setTimeout(() => ctrl.abort(), 4000);
+    try {
+      const r = await fetch(API, { signal: ctrl.signal });
+      const j = await r.json();
+      const v = j && j.current && j.current.temperature_2m;
+      if (typeof v !== 'number') throw new Error('no temp');
+      const temp = Math.round(v);
+      this.setState({ temp });
+      this.rise(temp);
+    } catch (e) { this.setState({ temp: null }); }
+    finally { clearTimeout(to); }
+  }
+  rise(target) {
+    const v = Math.max(-20, Math.min(25, target));
+    if (window.DLAKE.reduce) return this.setState({ level: v });
+    const s = performance.now();
+    const step = n => {
+      const p = Math.min(1, (n - s) / 800), e = 1 - Math.pow(1 - p, 3);
+      this.setState({ level: -20 + (v + 20) * e });
+      if (p < 1) this.raf = requestAnimationFrame(step);
+    };
+    this.raf = requestAnimationFrame(step);
+  }
+  recKey() {
+    if (window.DLAKE.sofiaNow().min < 720) return 'breakfast';
+    const t = typeof this.state.temp === 'number' ? this.state.temp : (MANUAL[this.state.manual] ?? -2);
+    return t <= -5 ? 'bob' : t <= 0 ? 'soup' : t <= 8 ? 'kachamak' : 'pizza';
+  }
+  renderVals() {
+    const D = window.DLAKE;
+    const L = D && this.state.ready ? D.lang() : 'bg', t = T[L];
+    if (!this.state.ready || !D) return { ready: false, t };
+    const { temp, level, manual } = this.state;
+    const fmt = n => (n < 0 ? '−' : '') + Math.abs(n);
+    const tempLabel = typeof temp === 'number' ? `${fmt(temp)} °C` : '– °C';
+    const y = 280 - (level + 20) * 250 / 45;
+    const k = this.recKey(), mobile = D.mobile();
+    const pl = { blue: D.t().blue, red: D.t().red, black: D.t().black };
+    const dish = (d, id) => ({ ...d, qty: D.qty(D.MENU.find(m => m.id === id)) });
+    return {
+      ready: true, t, p: D.PAGES, phone: D.PHONE, maps: D.MAPS_URL, mobile, desktop: !mobile, pl,
+      tempLabel, noTemp: temp === null,
+      thermoAria: `${t.thermo} ${tempLabel}`,
+      merc: { y, h: 300 - y }, pct: `${(level + 20) / 45 * 100}%`,
+      wxBtns: ['cold', 'cool', 'sunny'].map(w => ({
+        label: t[w], pressed: manual === w ? 'true' : 'false',
+        bg: manual === w ? '#1E1B18' : '#F6F4EF', fg: manual === w ? '#F6F4EF' : '#1E1B18',
+        onClick: () => this.setState({ manual: w })
+      })),
+      rec: { ...t.rec[k], img: REC[k].img, href: `${D.PAGES.menu}#${REC[k].id}` },
+      d1: dish(t.d1, 'manatarki'), d2: dish(t.d2, 'smilyanski-bob'), d3: dish(t.d3, 'kachamak-teleshko'), d4: dish(t.d4, 'dzholan'),
+      sudHref: `${D.PAGES.menu}#sudzhuk`,
+      reviews: [
+        { q: "Best place to eat on the slopes of Pamporovo. Friendly smiling staff, fast service and every dish is homemade and delicious.", name: "Алекасандър Станчев", tr: L === 'bg' ? T.bg.tr1 : '' },
+        { q: "The best soups i've ever had! The mushroom soup is heaven.", name: "Paulika Tudorika", tr: L === 'bg' ? T.bg.tr2 : '' },
+        { q: "Very good location next to the ski slopes. Nice view. Warm and cosy place.", name: "Alex Luvs Travel", tr: L === 'bg' ? T.bg.tr3 : '' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
